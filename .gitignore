@@ -1,0 +1,11 @@
+# Generated outputs
+*.png
+*.drawio
+
+# Python
+*.pyc
+__pycache__/
+
+# Temp files
+.tmp/
+*.tmp
